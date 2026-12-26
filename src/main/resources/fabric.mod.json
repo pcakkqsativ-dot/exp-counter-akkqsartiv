@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "xpbottles",
+  "version": "1.0.0",
+  "name": "XP Bottles",
+  "description": "Zeigt, wie viele XP-Flaschen jedes Rüstungsteil zum Reparieren braucht.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.xpbottles.XpBottlesClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
